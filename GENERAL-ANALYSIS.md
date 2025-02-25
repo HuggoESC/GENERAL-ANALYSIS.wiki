@@ -3,6 +3,7 @@ Super Mario Bros. is a 2D side-scrolling platformer. In this genre, the player c
 
 # Similar Games
 **· DuckTales:** Developed by Capcom in 1989, this game follows Scrooge McDuck in his quest for treasures, featuring similar platforming mechanics and diverse themed levels.
+
 **· Mega Man:** Released by Capcom in 1987, this title combines platforming with shooting elements, where the player controls a robot who must defeat various bosses in different levels.
 # Technical Profile
 **· Platform:** Nintendo Entertainment System (NES)
