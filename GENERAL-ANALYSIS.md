@@ -23,6 +23,7 @@ In Super Mario Bros., the brothers Mario and Luigi must rescue Princess Toadstoo
 
 # External Links
 [Super Mario Bros. on Wikipedia](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+
 [Super Mario Bros. Review on RetroJugones](https://www.retrojugones.com/2015/04/SuperMarioBrosAnalisis.html)
+
 [Super Mario Bros. Trilogy (NES) | IGN España (Review)](https://www.youtube.com/watch?v=0Hs7v-cwCis)
-This analysis provides a general overview of Super Mario Bros. for the NES, highlighting its genre, similar games, technical profile, and story. Let me know if you'd like any modifications! 🚀
