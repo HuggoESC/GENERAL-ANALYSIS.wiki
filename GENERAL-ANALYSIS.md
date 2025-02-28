@@ -1,3 +1,9 @@
+1. [Genre](#genre)
+2. [Similar Games](#similar-games)
+3. [Technical Profile](#technical-profile)
+4. [Game Story](#game-story)
+5. [External Links](#external-links)
+
 # Genre
 Super Mario Bros. is a 2D side-scrolling platformer. In this genre, the player controls a character who must run, jump, and avoid obstacles in various environments, facing enemies and overcoming challenges to progress through levels.
 
@@ -5,6 +11,7 @@ Super Mario Bros. is a 2D side-scrolling platformer. In this genre, the player c
 **· DuckTales:** Developed by Capcom in 1989, this game follows Scrooge McDuck in his quest for treasures, featuring similar platforming mechanics and diverse themed levels.
 
 **· Mega Man:** Released by Capcom in 1987, this title combines platforming with shooting elements, where the player controls a robot who must defeat various bosses in different levels.
+
 # Technical Profile
 **· Platform:** Nintendo Entertainment System (NES)
 
